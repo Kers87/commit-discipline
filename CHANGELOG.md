@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 - 2026-12-03
+
+### Added
+- Plugin icon at `.claude-plugin/icon.png` (1024 px square) for the plugin directory listing.
+  No change to the guards.
+
 ## 0.1.2 - 2026-11-17
 
 Repairs from an outside review of 0.1.1 (findings H-01 to H-11). Every repair has a check in
